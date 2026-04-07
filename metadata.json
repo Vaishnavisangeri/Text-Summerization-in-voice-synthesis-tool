@@ -1,0 +1,5 @@
+{
+  "name": "Text Summarizer AI",
+  "description": "An advanced NLP-powered tool to condense lengthy documents into concise summaries with integrated voice synthesis.",
+  "requestFramePermissions": []
+}
